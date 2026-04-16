@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-white text-black font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .zara-border {
+    @apply border border-black;
+  }
+  .zara-btn {
+    @apply bg-black text-white px-6 py-3 uppercase text-sm font-semibold tracking-widest hover:bg-neutral-800 transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .zara-btn-secondary {
+    @apply bg-transparent text-black border border-black px-6 py-3 uppercase text-sm font-semibold tracking-widest hover:bg-black hover:text-white transition-colors duration-300;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
